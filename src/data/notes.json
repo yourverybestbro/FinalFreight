@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-03",
+    "tag": "Launch",
+    "title": "Amazon Leo secures 120 launches on Blue Origin New Glenn, beginning in 2029",
+    "buyerNote": "A large block of New Glenn flights is spoken for; ask what is left for third parties before planning around it.",
+    "source": {
+      "name": "Payload, Dec 3, 2026",
+      "url": ""
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "tag": "Launch",
+    "title": "Planet Labs and Exolaunch sign a multi-launch agreement starting NET late 2027",
+    "buyerNote": "",
+    "source": {
+      "name": "Payload, Dec 3, 2026",
+      "url": ""
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "tag": "Stations",
+    "title": "Australia reportedly may not fly Katherine Bennell-Pegg to the ISS with Vast in 2027",
+    "buyerNote": "Reported, not confirmed.",
+    "source": {
+      "name": "Payload, Dec 3, 2026",
+      "url": ""
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "tag": "Contracts",
+    "title": "ElevationSpace, Japan Airlines, JAL Engineering and JALUX sign an MoU on LEO transportation and cargo recovery",
+    "buyerNote": "Return logistics matter for anything made in orbit; this is an MoU, not a bookable service.",
+    "source": {
+      "name": "Payload, Dec 2, 2026",
+      "url": ""
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "tag": "Launch",
+    "title": "General Galactic flies a propulsion demo on the NG-25 ISS resupply mission via a pathway used for science experiments, 52 days after starting the build",
+    "buyerNote": "A research-payload route can be an alternative when a planned ride slips; hardware had to shrink to fit.",
+    "source": {
+      "name": "Payload, Dec 1, 2026",
+      "url": ""
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "tag": "Stations",
+    "title": "Thales Alenia Space plans a dedicated company for station cargo return, depending on the result of its ESA ALADDIN bid",
+    "buyerNote": "Return service is contingent; do not plan a sample-return schedule around it yet.",
+    "source": {
+      "name": "Payload, Nov 30, 2026",
+      "url": ""
+    }
+  },
+  {
     "date": "2026-11-19",
     "tag": "Stations",
     "title": "Frontier Space reserves four Starlab middeck lockers; an unnamed pharmaceutical company wants to use some",
