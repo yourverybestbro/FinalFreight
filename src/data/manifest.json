@@ -16,13 +16,13 @@
     "mission": "Electron — Synspective StriX",
     "provider": "Rocket Lab",
     "type": "Dedicated",
-    "orbit": "SSO",
-    "window": "Dec 2026 (TBD)",
-    "status": "UNCONFIRMED",
-    "note": "Several StriX launches listed without firm dates",
+    "orbit": "LEO",
+    "window": "Nov 26, 2026",
+    "status": "LAUNCHED",
+    "note": "Payload reports a StriX launch on Nov 26; no December StriX date found",
     "source": {
-      "name": "Space Launch Now",
-      "url": "https://spacelaunchnow.me/launch/upcoming/"
+      "name": "Payload, Nov 30, 2026",
+      "url": ""
     }
   },
   {
@@ -56,12 +56,12 @@
     "provider": "SpaceX Falcon 9",
     "type": "Rideshare",
     "orbit": "SSO",
-    "window": "Date unconfirmed",
-    "status": "UNCONFIRMED",
-    "note": "Listed for Oct 2026; confirm with SpaceX",
+    "window": "Oct 1, 2026",
+    "status": "LAUNCHED",
+    "note": "130 payloads listed",
     "source": {
-      "name": "Space Launch Now",
-      "url": "https://spacelaunchnow.me/launch/upcoming/"
+      "name": "Next Spaceflight",
+      "url": "https://nextspaceflight.com/launches/details/7611/"
     }
   },
   {
@@ -113,6 +113,32 @@
     "note": "Two dedicated launches purchased; the second is not dated in the source",
     "source": {
       "name": "Payload, Nov 25, 2026",
+      "url": ""
+    }
+  },
+  {
+    "mission": "MDA CHORUS, with ICEYE and SEOPS payloads",
+    "provider": "SpaceX Falcon 9",
+    "type": "Rideshare",
+    "orbit": "LEO",
+    "window": "Dec 4, 2026",
+    "status": "LAUNCHED",
+    "note": "SEOPS manifested a third-party satellite (Rose) on the flight",
+    "source": {
+      "name": "Space.com, Dec 4, 2026",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video"
+    }
+  },
+  {
+    "mission": "Vigoride-10 (Momentus) on SEOPS Waymaker-1",
+    "provider": "SpaceX Falcon 9",
+    "type": "Rideshare",
+    "orbit": "Not stated",
+    "window": "NET 2028",
+    "status": "SCHEDULED",
+    "note": "Dedicated rideshare mission organized by SEOPS",
+    "source": {
+      "name": "Payload, Dec 2, 2026",
       "url": ""
     }
   }
