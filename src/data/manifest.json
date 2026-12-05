@@ -107,13 +107,13 @@
     "mission": "MDA CHORUS, with ICEYE and SEOPS payloads",
     "provider": "SpaceX Falcon 9",
     "type": "Rideshare",
-    "orbit": "Mid-inclination LEO (primary payload)",
+    "orbit": "LEO",
     "window": "Dec 4, 2026",
     "status": "LAUNCHED",
     "note": "SEOPS manifested a third-party satellite (Rose) on the flight",
     "source": {
-      "name": "Orbital Wire, Dec 2026",
-      "url": "https://orbital-wire.com/satellite-infrastructure/spacex-launches-two-mda-chorus-satellites-florida/"
+      "name": "Space.com, Dec 4, 2026",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video"
     }
   },
   {
