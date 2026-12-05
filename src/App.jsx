@@ -65,14 +65,16 @@ function SectionHeading({ id, children, meta }) {
 /* ---------- sections ---------- */
 
 function MarketNotes() {
+  const [all, setAll] = useState(false);
   const sorted = [...notes].sort((a, b) => b.date.localeCompare(a.date));
+  const shown = all ? sorted : sorted.slice(0, 4);
   return (
     <section aria-labelledby="notes-h" className="border border-slate-700/60 bg-slate-900/40">
       <SectionHeading id="notes-h" meta="Third-party reporting, linked to source">
         Market Notes
       </SectionHeading>
       <ul className="divide-y divide-slate-800/60">
-        {sorted.map((n) => (
+        {shown.map((n) => (
           <li key={n.title} className="px-5 py-4 grid gap-1 sm:grid-cols-[8rem_1fr] sm:gap-4">
             <div className="text-xs font-mono text-slate-400">
               <time dateTime={n.date}>{fmtDate(n.date)}</time>
@@ -93,6 +95,9 @@ function MarketNotes() {
           </li>
         ))}
       </ul>
+      <button type="button" aria-expanded={all} onClick={() => setAll(!all)} className="w-full min-h-11 border-t border-slate-700/60 text-slate-200 hover:text-white text-xs uppercase tracking-widest">
+        {all ? "Show fewer" : `Show all ${sorted.length} notes`}
+      </button>
     </section>
   );
 }
@@ -461,13 +466,6 @@ export default function FinalFreight() {
           </p>
         </section>
 
-        <MarketNotes />
-
-        <div className="grid grid-cols-1 xl:grid-cols-4 gap-6">
-          <LaunchWatch onAsk={ask} />
-          <RateReference />
-        </div>
-
         <div className="grid grid-cols-1 xl:grid-cols-2 gap-6">
           <Services />
           <section id="request" aria-labelledby="request-h" className="border border-slate-700/60 bg-slate-900/40 p-6 scroll-mt-4">
@@ -480,6 +478,13 @@ export default function FinalFreight() {
             <QuoteForm key={topic} topic={topic} />
           </section>
         </div>
+
+        <div className="grid grid-cols-1 xl:grid-cols-4 gap-6">
+          <LaunchWatch onAsk={ask} />
+          <RateReference />
+        </div>
+
+        <MarketNotes />
 
         <footer className="border-t border-slate-800 pt-6 pb-4 flex flex-col lg:flex-row lg:items-center justify-between gap-3 text-xs text-slate-400">
           <p>Final Freight LLC · Memphis, TN · <a className="underline" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
