@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-08",
+    "tag": "Launch",
+    "title": "Blue Origin raises a $10B+ Series A at a $140B+ valuation to increase New Glenn flight cadence",
+    "buyerNote": "Recent contracts already fill much of the coming capacity; ask what is open to third parties.",
+    "source": {
+      "name": "Payload, Dec 8, 2026",
+      "url": ""
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "tag": "Launch",
+    "title": "Google selects New Glenn to launch its Project Suncatcher constellation, with flights starting in 2029",
+    "buyerNote": "",
+    "source": {
+      "name": "Payload, Dec 8, 2026",
+      "url": ""
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "tag": "Contracts",
+    "title": "SpaceX wins a $93M Space Development Agency launch contract",
+    "buyerNote": "",
+    "source": {
+      "name": "Payload, Dec 8, 2026",
+      "url": ""
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "tag": "Contracts",
+    "title": "NASA issues SBIR/STTR awards for 302 projects totaling $171M",
+    "buyerNote": "Federal seed funding; check the list for in-space manufacturing teams.",
+    "source": {
+      "name": "Payload, Dec 8, 2026",
+      "url": ""
+    }
+  },
+  {
     "date": "2026-12-03",
     "tag": "Launch",
     "title": "Amazon Leo secures 120 launches on Blue Origin New Glenn, beginning in 2029",
