@@ -1,5 +1,75 @@
 [
   {
+    "date": "2026-12-17",
+    "tag": "Contracts",
+    "title": "KULR Technology Group receives a purchase order worth $600,000+ from a US battery-tech company for commercial-space-related screening services",
+    "buyerNote": "A terrestrial battery maker paying for space-related cell screening; small, and the customer is unnamed.",
+    "source": {
+      "name": "Payload, Dec 17, 2026",
+      "url": ""
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "tag": "Stations",
+    "title": "Vast is among the companies submitting proposals for NASA's Commercial LEO Destinations program",
+    "buyerNote": "Proposal stage only; no award yet.",
+    "source": {
+      "name": "Payload, Dec 17, 2026",
+      "url": ""
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "tag": "Launch",
+    "title": "The Smithsonian receives Varda's first reentry capsule and its pharmaceutical payload",
+    "buyerNote": "A pharmaceutical payload has come back from orbit; this is a museum handover, not a service price.",
+    "source": {
+      "name": "Payload, Dec 17, 2026",
+      "url": ""
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "tag": "Stations",
+    "title": "Gravitics and Axiom Space expand a cargo-integration-and-delivery agreement for Axiom Station to $270M, with up to six cargo missions",
+    "buyerNote": "Cargo logistics are being contracted ahead of the station; the source gives no flight date for Axiom Station.",
+    "source": {
+      "name": "Payload, Dec 16, 2026",
+      "url": ""
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "tag": "Contracts",
+    "title": "Starfighters Space says an undisclosed customer will use at least four high-speed flights for reusable-spacecraft-materials testing",
+    "buyerNote": "Unnamed customer; a materials-testing route that is not an orbital service.",
+    "source": {
+      "name": "Payload, Dec 16, 2026",
+      "url": ""
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "tag": "Stations",
+    "title": "SpaceX confirms Axiom Space and Voyager Technologies have not signed Crew Dragon contracts for their NASA private astronaut missions, leaving Vast as the only awardee with a ride",
+    "buyerNote": "Crew transport for private ISS missions is not locked in; any station-linked payload schedule is soft.",
+    "source": {
+      "name": "Payload, Dec 15, 2026",
+      "url": ""
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "tag": "Launch",
+    "title": "The European Commission says it is finalizing a 22-launch IRIS² agreement with Arianespace",
+    "buyerNote": "Another block of launches committed to one constellation.",
+    "source": {
+      "name": "Payload, Dec 15, 2026",
+      "url": ""
+    }
+  },
+  {
     "date": "2026-12-03",
     "tag": "Launch",
     "title": "Amazon Leo secures 120 launches on Blue Origin New Glenn, beginning in 2029",
