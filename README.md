@@ -11,7 +11,7 @@ All schedule, rate and news content lives in `src/data/`. No component code need
 | `site.json` | `updated` date shown in the header. Bump it whenever you review the data. If it is more than 21 days old, the page shows an "may be out of date" notice. |
 | `manifest.json` | Launch Watch table. Status: `LAUNCHED`, `SLIPPED`, `UNCONFIRMED`, `SCHEDULED`. |
 | `rates.json` | Reference Rates sidebar. Only published or reported list prices, each with a source. |
-| `notes.json` | Market Notes. Third-party reporting only, paraphrased, with a source. |
+| `notes.json` | Market Notes (latest four shown, the rest behind "Show all"). Third-party reporting only, paraphrased, with a source. |
 
 Rules: every figure needs a source; no placeholder numbers; remove rows once they are no longer useful.
 
